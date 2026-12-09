@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env
+.env.localrmdir /s /q node_modules
+npm install
