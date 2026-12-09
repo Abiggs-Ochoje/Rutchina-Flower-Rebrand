@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: Inter, sans-serif; background: #fff; color: #101010; }
+* { box-sizing: border-box; }
+::selection { background: #F6C515; color: #101010; }
+
+@layer components {
+  .container-rutchina { @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-red px-6 py-3 font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:bg-red-700; }
+  .btn-dark { @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand-black px-6 py-3 font-bold text-white transition hover:-translate-y-0.5; }
+  .eyebrow { @apply mb-3 inline-flex items-center gap-2 rounded-full bg-brand-yellow/25 px-3 py-1 text-xs font-extrabold uppercase tracking-[0.2em] text-brand-black; }
+}
